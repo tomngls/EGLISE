@@ -2506,6 +2506,24 @@ nbPhotos: 5,
 
   nbPhotos: 6,
 },
+{
+  id: "eglise-saints-chrystole-et-pierre-comines",
+
+  nom: "Saints Chrystole et Pierre",
+
+  type: "Église",
+
+  ville: "Comines",
+
+  pays: "France",
+
+  latitude: 50.7654817,
+  longitude: 3.0069531,
+
+  dossier: "eglise-saints-chrystole-et-pierre-comines",
+
+  nbPhotos: 9,
+},
 
 
 
