@@ -2470,6 +2470,42 @@ nbPhotos: 5,
 
   nbPhotos: 1,
 },
+{
+  id: "chapelle-hermitage-gantois",
+
+  nom: "Chapelle Hermitage Gantois",
+
+  type: "Chapelle",
+
+  ville: "Lille",
+
+  pays: "France",
+
+  latitude: 50.6312489,
+  longitude: 3.0680555,
+
+  dossier: "chapelle-hermitage-gantois",
+
+  nbPhotos: 5,
+},
+{
+  id: "eglise-saint-vaast-wambrechies",
+
+  nom: "Saint-Vaast",
+
+  type: "Église",
+
+  ville: "Wambrechies",
+
+  pays: "France",
+
+  latitude: 50.6872542,
+  longitude: 3.0530519,
+
+  dossier: "eglise-saint-vaast-wambrechies",
+
+  nbPhotos: 6,
+},
 
 
 
