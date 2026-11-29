@@ -2452,6 +2452,25 @@ nbPhotos: 5,
 
   nbPhotos: 8,
 },
+{
+  id: "eglise-saint-omer-verchin",
+
+  nom: "Saint Omer",
+
+  type: "Église",
+
+  ville: "Verchin",
+
+  pays: "France",
+
+  latitude: 50.4940656,
+  longitude: 2.1854036,
+
+  dossier: "eglise-saint-omer-verchin",
+
+  nbPhotos: 1,
+},
+
 
 
 
